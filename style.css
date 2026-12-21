@@ -152,7 +152,7 @@ a { color: #0F766E; }
 
 #boxes ul { margin-left: 20px; color: #334155; }
 #boxes article {
-  background-color: #FFFFFF;
+  background-color: blue;
   border: 1px solid #DCE5E3;
   border-radius: 12px;
   padding: 20px;

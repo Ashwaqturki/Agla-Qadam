@@ -38,6 +38,11 @@ header a {
   font-weight: 600;
   white-space: nowrap;
 }
+.intake-card{
+  background-color: blue;
+  border-radius: 20px;
+  padding: 40px;
+}
 
 header a:hover {
   color: #D9A441;
